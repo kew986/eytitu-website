@@ -155,7 +155,7 @@ export const Footer: React.FC = () => {
             <span className="text-neutral-600">•</span>
             <a
               href="https://eytitu.com/privacy"
-              className="hover:text-white transition-colors cursor-pointer"
+              className="text-[#F8E804] hover:text-[#faed36] font-medium transition-colors cursor-pointer"
             >
               Privacy Policy
             </a>
