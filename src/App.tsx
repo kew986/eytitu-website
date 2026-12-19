@@ -1,10 +1,20 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Header } from './components/layout/Header';
 import { Footer } from './components/layout/Footer';
 import { ScrollToTopOrHash } from './components/utils/ScrollToTopOrHash';
 import { HomePage } from './pages/HomePage';
 import { GuidesPage } from './pages/GuidesPage';
+
+const OFFICIAL_PRIVACY_POLICY_URL = 'https://eytitu.com/privacy';
+
+const PrivacyPolicyRedirect: React.FC = () => {
+  useEffect(() => {
+    window.location.replace(OFFICIAL_PRIVACY_POLICY_URL);
+  }, []);
+
+  return null;
+};
 
 export const App: React.FC = () => {
   return (
@@ -21,6 +31,7 @@ export const App: React.FC = () => {
           <Routes>
             <Route path="/" element={<HomePage />} />
             <Route path="/guides" element={<GuidesPage />} />
+            <Route path="/privacy" element={<PrivacyPolicyRedirect />} />
             {/* Catch-all route returns to the main landing page */}
             <Route path="*" element={<HomePage />} />
           </Routes>

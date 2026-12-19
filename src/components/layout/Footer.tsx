@@ -154,12 +154,8 @@ export const Footer: React.FC = () => {
             </a>
             <span className="text-neutral-600">•</span>
             <a
-              href="#privacy"
-              onClick={(e) => {
-                e.preventDefault();
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-              }}
-              className="hover:text-white transition-colors cursor-pointer"
+              href="https://eytitu.com/privacy"
+              className="text-[#F8E804] hover:text-[#faed36] font-medium transition-colors cursor-pointer"
             >
               Privacy Policy
             </a>
